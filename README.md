@@ -77,7 +77,10 @@
 
 ### 技术交流与商务支持
 
-<img width="214" height="376" alt="微信图片_20261117172047_92_98" src="https://github.com/user-attachments/assets/e18d549b-f4e8-4ff7-9d3e-b83c54d878bc" />
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/2325cff6-1844-4278-a9be-167db0d99356" />
+
+
+
 
 
 
@@ -105,6 +108,6 @@
 
 如因人数限制无法加群时，可加运营同学拉入技术交流群
 
-![谭京](https://github.com/user-attachments/assets/fe1ad5c9-fd41-43ac-9d9e-5dffdcaf1515)
+<img width="156" height="222" alt="微信图片_20261210092711_125_98" src="https://github.com/user-attachments/assets/314ac566-5a9a-4966-affd-b0583ca71e4a" />
 
 
